@@ -1,0 +1,21 @@
+# build/cache
+.next/
+out/
+dist/
+coverage/
+*.log
+
+# deps
+node_modules/
+
+# env/segredos
+.env*
+!.env.example
+
+# editor
+.vscode/
+.idea/
+
+# sistema
+.DS_Store
+Thumbs.db
